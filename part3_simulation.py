@@ -1,8 +1,9 @@
 from part1_random import get_digits, arrival_table, get_time
 from part2_agents import make_agents, serve_call
 
-def run_simulation(num_calls=1000):
-    agents = make_agents()
+def run_simulation(num_calls=1000, agents=None):
+    if agents is None: \\ إذا فاضية، اعملي الموظفين زي قبل
+        agents = make_agents()
     simulation_records = []
     current_arrival_time = 0
 
